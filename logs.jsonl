@@ -1,0 +1,4 @@
+{"event_id":"demo-001","service":"synthetic-payment","level":"INFO","code":"payment.confirmed","message":"Payment recorded."}
+{"event_id":"demo-002","service":"synthetic-payment","level":"ERROR","code":"payment.retry_unknown","message":"Provider status uncertain; retry was attempted before reconciliation."}
+{"event_id":"demo-002","service":"synthetic-payment","level":"ERROR","code":"payment.retry_unknown","message":"Duplicate log delivery."}
+{"event_id":"demo-003","service":"synthetic-catalog","level":"WARN","code":"catalog.slow_request","message":"Synthetic latency notice."}
